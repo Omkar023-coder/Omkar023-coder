@@ -1,209 +1,210 @@
-# Hi, I'm Omkar Waghmare 👋🏻
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e3a8a,50:3b82f6,100:60a5fa&amp;height=150&amp;section=header" width="100%"/>
+</div>
 
-### AI/ML Engineer • Backend Developer • GenAI Enthusiast
+# Hey, I'm Omkar Waghmare 👋
 
-I'm a Computer Engineering undergraduate passionate about building **AI-powered backend systems, intelligent automation, and production-oriented GenAI applications**.
+**AI/ML Engineer · Backend Developer · GenAI Enthusiast**
 
-I enjoy turning complex problems into practical software — from **constraint-based timetable optimization** and **computer vision systems** to **RAG pipelines, Text-to-SQL systems, and multi-agent AI workflows**.
+I am a Computer Engineering undergraduate at MIT Academy of Engineering, Pune with a CGPA of 7.82/10. I enjoy building AI-powered backend systems, intelligent automation, and production-oriented GenAI applications. I love turning complex problems into practical software — from constraint-based timetable optimization and real-time computer vision systems to RAG pipelines, Text-to-SQL engines, and multi-agent AI workflows 😄
 
-🏆 **Smart India Hackathon 2025 National Winner — 1st Place Nationwide**
+- 💻 Currently working on **Multi-Agent AI Workflows (LangGraph), RAG Systems, and Production FastAPI Backends**
+- 🌱 Currently exploring **AI Evaluation, Guardrails, Observability, and PostgreSQL Optimization**
+- 🚀 Focused on **LLM Applications, Text-to-SQL Engines, Computer Vision, and Scalable Backend Systems**
+- 🏆 **Smart India Hackathon 2025 National Winner (1st Place Nationwide)** & **2nd Runner-Up — Innovation Competition**
+- 🎓 **Oracle Certified Foundations Associate (AI & Cloud Foundations)** | **MHT-CET: 93.39 Percentile**
+- ⚡ Motto: *Building intelligent systems, one problem at a time*
+
+## Tech Stack
+
+<table>
+<tr>
+<th align="left">Category</th>
+<th align="left">Technologies</th>
+</tr>
+
+<tr>
+<td><b>Languages & Core CS</b></td>
+<td>
+<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/-DSA_%26_OOP-1E3A8A?style=flat-square&logo=leetcode&logoColor=white" alt="DSA and OOP"/>
+</td>
+</tr>
+
+<tr>
+<td><b>Generative AI & LLMs</b></td>
+<td>
+<img src="https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/-LangGraph-0F172A?style=flat-square" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/-RAG_Pipelines-2563EB?style=flat-square" alt="RAG"/>
+<img src="https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
+<img src="https://img.shields.io/badge/-Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
+<img src="https://img.shields.io/badge/-Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/-AI_Agents-0284C7?style=flat-square" alt="AI Agents"/>
+</td>
+</tr>
+
+<tr>
+<td><b>Machine Learning & CV</b></td>
+<td>
+<img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/-CNN--LSTM-7C3AED?style=flat-square" alt="CNN-LSTM"/>
+<img src="https://img.shields.io/badge/-Video_Analytics-4F46E5?style=flat-square" alt="Video Analytics"/>
+</td>
+</tr>
+
+<tr>
+<td><b>Backend & Testing</b></td>
+<td>
+<img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/-REST_APIs-0D9488?style=flat-square" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
+<img src="https://img.shields.io/badge/-Schema_Validation-1E40AF?style=flat-square" alt="Schema Validation"/>
+</td>
+</tr>
+
+<tr>
+<td><b>Databases & Vector Stores</b></td>
+<td>
+<img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/-ChromaDB-FF6F00?style=flat-square" alt="ChromaDB"/>
+</td>
+</tr>
+
+<tr>
+<td><b>Cloud & DevOps Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/-Oracle_Cloud_(OCI)-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud"/>
+<img src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD"/>
+<img src="https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</td>
+</tr>
+
+</table>
+
+## Experience
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Graphite Technology Solutions Pvt. Ltd.</h3>
+<p><b>Associate AI/ML Engineer Intern</b> · Jul 2026 – Sep 2026</p>
+<p>Built stateful multi-agent workflows with LangGraph, OpenAI, and Gemini grounded via vector DBs and internal REST APIs. Added schema validation and defensive input guardrails, reducing processing errors by <b>40%</b>.</p>
+<p>
+<img src="https://img.shields.io/badge/-LangGraph-0F172A?style=flat-square" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
+<img src="https://img.shields.io/badge/-Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
+<img src="https://img.shields.io/badge/-Vector_DB-2563EB?style=flat-square" alt="Vector DB"/>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Monarch Surveyors & Engineering Consultants</h3>
+<p><b>Software Developer Intern</b> · Jan 2026 – May 2026</p>
+<p>Optimized PostgreSQL and MySQL queries (<b>25% faster</b> execution), built Python pipelines to clean and validate 1,000+ engineering records, and exposed FastAPI REST services, cutting manual processing time by <b>30%</b>.</p>
+<p>
+<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+</p>
+
+</td>
+</tr>
+</table>
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Omkar023-coder?tab=repositories">Enterprise AI Document Assistant — RAG</a></h3>
+<p>Production-oriented Retrieval-Augmented Generation system for natural-language Q&A over organizational documents using semantic vector retrieval, FastAPI endpoints, and <b>144 passing Pytest tests</b>.</p>
+<p>
+<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/-ChromaDB-FF6F00?style=flat-square" alt="ChromaDB"/>
+<img src="https://img.shields.io/badge/-Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Omkar023-coder?tab=repositories">Enterprise Decision Intelligence Platform</a></h3>
+<p>Schema-aware Text-to-SQL AI engine converting natural-language business questions into validated SQL queries with ambiguity clarification and <b>20% faster</b> FastAPI response times.</p>
+<p>
+<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/-RAG_Pipelines-2563EB?style=flat-square" alt="RAG"/>
+<img src="https://img.shields.io/badge/-LLMs-412991?style=flat-square" alt="LLMs"/>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Omkar023-coder/sih-2025">Smart AI Timetable Generator (SIH 2025 Winner)</a></h3>
+<p><b>1st Place Nationwide</b> at Smart India Hackathon 2025. Constraint-satisfaction scheduling engine built with Google OR-Tools CP-SAT to generate conflict-free academic timetables across rooms, faculty, and labs.</p>
+<p>
+<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/-Google_OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google OR-Tools"/>
+<img src="https://img.shields.io/badge/-CP--SAT-1E3A8A?style=flat-square" alt="CP-SAT"/>
+<img src="https://img.shields.io/badge/-Constraint_Programming-0284C7?style=flat-square" alt="Constraint Programming"/>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Omkar023-coder?tab=repositories">Real-Time AI Video Analytics System</a></h3>
+<p>Computer vision surveillance pipeline using OpenCV preprocessing and CNN-LSTM temporal modeling to detect suspicious activities from live video streams at <b>30+ FPS</b> with <b>sub-40 ms</b> frame latency.</p>
+<p>
+<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/-CNN--LSTM-7C3AED?style=flat-square" alt="CNN-LSTM"/>
+<img src="https://img.shields.io/badge/-Deep_Learning-4F46E5?style=flat-square" alt="Deep Learning"/>
+</p>
+
+</td>
+</tr>
+</table>
+
+<p align="right"><a href="https://github.com/Omkar023-coder?tab=repositories"><b>Explore More Projects on GitHub →</b></a></p>
+
+## Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omkar-waghmare-7b3ba827b/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:omkarwaghmare023@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Omkar023-coder)
 
 ---
 
-## 🎓 Education
+### For Recruiters
 
-**MIT Academy of Engineering, Pune**  
-**B.Tech in Computer Engineering**  
-2023 – 2027  
-**CGPA: 7.82/10**
+### For Recruiters
 
-**Swami Vivekanand Higher Secondary School, Latur**  
-HSC — **76.33%**
+[![Resume](https://img.shields.io/badge/_View_Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/16aKQCT-7LC2MdnScaT6cnI5InDbeViDB/view?usp=sharing)
 
-**Saraswati Higher Secondary School, Latur**  
-SSC — **87.8%**
+> 💼 Open to **AI Engineer · ML Engineer · GenAI Engineer · Backend Engineer** roles — feel free to view my resume and reach out!
 
----
-
-## 💼 Experience
-
-### Graphite Technology Solutions Pvt. Ltd.
-**Associate AI/ML Engineer Intern** | Jul 2026 – Sep 2026
-
-- Built **stateful multi-agent workflows** in Python using **LangGraph and LLM APIs (OpenAI, Gemini)** to automate multi-step reasoning and tool execution.
-- Grounded agent responses using **vector databases and internal REST APIs**, reducing dependency on unverified LLM-generated information.
-- Implemented **schema validation, defensive input guardrails, and execution-path testing** for reliable agent workflows.
-- Debugged and tested agent execution paths, contributing to a **40% reduction in processing errors**.
-
-### Monarch Surveyors and Engineering Consultants Ltd.
-**Software Developer Intern** | Jan 2026 – May 2026
-
-- Replaced manual data-retrieval workflows with optimized **PostgreSQL and MySQL queries**, improving query execution time by **25%**.
-- Developed Python data pipelines to **clean, validate, transform, and structure 1,000+ engineering records**.
-- Built **FastAPI REST services** to expose processed engineering data for internal applications.
-- Collaborated with senior developers to debug parsing issues across inconsistent file formats, reducing **manual processing time by 30%**.
-
----
-
-# 🚀 Featured Projects
-
-## 🧠 Enterprise AI Document Assistant — RAG
-
-**Python • FastAPI • ChromaDB • Hugging Face • LangChain • Pytest**
-
-- Built a **Retrieval-Augmented Generation (RAG)** system for natural-language question answering over organizational documents.
-- Implemented document ingestion, chunking, embedding generation, and **semantic vector retrieval** using Hugging Face embeddings and ChromaDB.
-- Developed a **FastAPI backend** with structured REST endpoints for document processing and question answering.
-- Added comprehensive unit and integration testing with **144 Pytest tests**, all passing.
-- Designed the system with a focus on **retrieval quality, grounded responses, API reliability, and production-oriented architecture**.
-
----
-
-## 💻 Enterprise Decision Intelligence Platform — Text-to-SQL AI
-
-**Python • FastAPI • PostgreSQL • SQL • RAG • LLMs**
-
-- Built an AI system that converts **natural-language business questions into executable SQL queries**.
-- Designed a **schema-aware retrieval layer** that provides relevant database metadata to the LLM before SQL generation.
-- Implemented SQL validation to verify generated queries against the database's **actual tables and columns** before execution.
-- Developed a clarification mechanism for **ambiguous business questions** instead of blindly executing potentially incorrect queries.
-- Exposed the complete Text-to-SQL engine through a **FastAPI REST backend and dashboard**.
-- Optimized backend processing to achieve approximately **20% lower API response time**.
-
----
-
-## 🏆 Smart AI Timetable Generator
-
-**Python • Google OR-Tools • CP-SAT • Constraint Programming**
-
-### 🥇 Smart India Hackathon 2025 — National Winner
-
-**1st Place Nationwide**
-
-- Developed an intelligent timetable generation system capable of handling complex academic scheduling constraints.
-- Designed a **constraint-satisfaction model using Google OR-Tools CP-SAT** to generate conflict-free timetables.
-- Handled constraints involving **faculty availability, rooms, batches, courses, labs, and academic scheduling requirements**.
-- Evaluated a heuristic scheduling approach against CP-SAT and selected **constraint optimization** after the heuristic approach failed on difficult edge cases.
-- Contributed to backend development, constraint handling, API integration, and system optimization as part of the winning team.
-
----
-
-## 🎥 Real-Time AI-Powered Video Analytics System
-
-**Python • PyTorch • OpenCV • CNNs • Deep Learning**
-
-- Architected a computer vision surveillance system for automatically detecting **suspicious activities and anomalies from live CCTV/video streams**.
-- Implemented OpenCV preprocessing pipelines including **frame extraction, normalization, background subtraction, and temporal frame stacking**.
-- Extracted spatial-temporal motion patterns for deep learning-based action recognition.
-- Trained and fine-tuned **CNN-LSTM architectures** for temporal activity classification.
-- Optimized inference and processing queues to sustain **30+ FPS** with **sub-40 ms frame latency**.
-- Designed the pipeline for real-time video inference through efficient frame processing and temporal modeling.
-
----
-
-# 🛠️ Technical Skills
-
-### 👨‍💻 Languages & Core CS
-
-`Python` `Java` `SQL` `Data Structures & Algorithms`  
-`Object-Oriented Programming` `Algorithm Complexity Analysis`
-
-### ⚙️ Backend & APIs
-
-`FastAPI` `REST APIs` `Python Backend`  
-`Schema Validation` `Input Validation` `Unit Testing` `Integration Testing` `Pytest`
-
-### 🗄️ Databases
-
-`PostgreSQL` `MySQL` `SQL Optimization`  
-`ChromaDB` `Vector Databases`
-
-### 🤖 Generative AI & Machine Learning
-
-`LLM APIs` `OpenAI` `Gemini` `RAG`  
-`LangChain` `LangGraph` `Hugging Face`  
-`Vector Search` `Embeddings` `AI Agents`  
-`PyTorch` `scikit-learn`
-
-### 👁️ Computer Vision
-
-`OpenCV` `CNNs` `CNN-LSTM` `Video Analytics`  
-`Action Recognition` `Deep Learning` `Temporal Modeling`
-
-### ☁️ Cloud & Development Tools
-
-`Docker` `Oracle Cloud (OCI)` `Linux`  
-`Git` `GitHub` `CI/CD` `Streamlit`
-
----
-
-# 🏅 Achievements & Certifications
-
-🏆 **Smart India Hackathon 2025 — National Winner**  
-**1st Place Nationwide** for an AI-powered timetable scheduling solution.
-
-🥈 **2nd Runner-Up — Innovation Competition**
-
-📊 **MHT-CET — 93.39 Percentile**
-
-☁️ **Oracle Certified Foundations Associate — AI & Cloud Foundations**
-
----
-
-# 📊 What I Build
-
-```text
-AI Engineering
-     │
-     ├── LLM Applications
-     ├── RAG Systems
-     ├── AI Agents & LangGraph
-     ├── Text-to-SQL
-     └── AI Evaluation & Guardrails
-     
-Backend Engineering
-     │
-     ├── FastAPI
-     ├── REST APIs
-     ├── PostgreSQL / MySQL
-     ├── Data Pipelines
-     └── Testing & Validation
-
-Machine Learning
-     │
-     ├── Computer Vision
-     ├── Deep Learning
-     ├── CNN / LSTM
-     └── Real-Time Video Analytics
-
-Problem Solving
-     │
-     ├── Data Structures & Algorithms
-     ├── Constraint Programming
-     ├── Optimization
-     └── System Design
-```
-
----
-
-## 🌱 Currently Exploring
-
-- Advanced **LLM & RAG architectures**
-- **Multi-Agent AI systems** with LangGraph
-- AI **evaluation, guardrails, and observability**
-- Production-grade **FastAPI backend architecture**
-- **PostgreSQL optimization** and scalable data systems
-- Cloud deployment and **Docker-based AI services**
-- AI system **latency, cost, and reliability optimization**
-
----
-
-## 📫 Let's Connect
-
-I'm interested in opportunities related to:
-
-**AI Engineer • ML Engineer • GenAI Engineer • Backend Engineer • Python Developer**
-
-If you're building something interesting with **AI, backend systems, or intelligent automation**, I'd love to connect and collaborate.
-
-⭐ *Building intelligent systems, one problem at a time.*
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e3a8a,50:3b82f6,100:60a5fa&amp;height=120&amp;section=footer" width="100%"/>
+</div>
