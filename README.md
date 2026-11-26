@@ -28,6 +28,7 @@ I am a Computer Engineering undergraduate at MIT Academy of Engineering, Pune wi
 <td>
 <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
 <img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
 <img src="https://img.shields.io/badge/-DSA_%26_OOP-1E3A8A?style=flat-square&logo=leetcode&logoColor=white" alt="DSA and OOP"/>
 </td>
@@ -58,9 +59,12 @@ I am a Computer Engineering undergraduate at MIT Academy of Engineering, Pune wi
 </tr>
 
 <tr>
-<td><b>Backend & Testing</b></td>
+<td><b>Backend, Web & Testing</b></td>
 <td>
 <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/-React.js-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React.js"/>
 <img src="https://img.shields.io/badge/-REST_APIs-0D9488?style=flat-square" alt="REST APIs"/>
 <img src="https://img.shields.io/badge/-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
 <img src="https://img.shields.io/badge/-Schema_Validation-1E40AF?style=flat-square" alt="Schema Validation"/>
@@ -72,6 +76,7 @@ I am a Computer Engineering undergraduate at MIT Academy of Engineering, Pune wi
 <td>
 <img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
 <img src="https://img.shields.io/badge/-ChromaDB-FF6F00?style=flat-square" alt="ChromaDB"/>
 </td>
 </tr>
@@ -131,6 +136,20 @@ I am a Computer Engineering undergraduate at MIT Academy of Engineering, Pune wi
 <tr>
 <td width="50%" valign="top">
 
+<h3><a href="https://github.com/Omkar023-coder/HotMeal_Food_Safety">HotMeal Food Safety Intelligence</a></h3>
+<p>Full-stack MERN food delivery platform extended with an AI-ready <b>Restaurant Safety Intelligence</b> system featuring chronological safety timelines, open-data ingestion pipelines (Chicago CDPH & NYC DOHMH), SHA-256 deduplication, and an admin observability dashboard.</p>
+<p>
+<img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/-React.js-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React.js"/>
+<img src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/-Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay"/>
+<img src="https://img.shields.io/badge/-REST_APIs-0D9488?style=flat-square" alt="REST APIs"/>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
 <h3><a href="https://github.com/Omkar023-coder?tab=repositories">Enterprise AI Document Assistant — RAG</a></h3>
 <p>Production-oriented Retrieval-Augmented Generation system for natural-language Q&A over organizational documents using semantic vector retrieval, FastAPI endpoints, and <b>144 passing Pytest tests</b>.</p>
 <p>
@@ -143,6 +162,9 @@ I am a Computer Engineering undergraduate at MIT Academy of Engineering, Pune wi
 </p>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Omkar023-coder?tab=repositories">Enterprise Decision Intelligence Platform</a></h3>
@@ -156,9 +178,6 @@ I am a Computer Engineering undergraduate at MIT Academy of Engineering, Pune wi
 </p>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Omkar023-coder/sih-2025">Smart AI Timetable Generator (SIH 2025 Winner)</a></h3>
@@ -171,6 +190,9 @@ I am a Computer Engineering undergraduate at MIT Academy of Engineering, Pune wi
 </p>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Omkar023-coder?tab=repositories">Real-Time AI Video Analytics System</a></h3>
@@ -184,10 +206,14 @@ I am a Computer Engineering undergraduate at MIT Academy of Engineering, Pune wi
 </p>
 
 </td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Omkar023-coder?tab=repositories">Explore More →</a></h3>
+<p>Explore additional AI/ML, RAG, computer vision, and full-stack backend projects on my GitHub profile.</p>
+
+</td>
 </tr>
 </table>
-
-<p align="right"><a href="https://github.com/Omkar023-coder?tab=repositories"><b>Explore More Projects on GitHub →</b></a></p>
 
 ## Let's Connect
 
@@ -196,8 +222,6 @@ I am a Computer Engineering undergraduate at MIT Academy of Engineering, Pune wi
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Omkar023-coder)
 
 ---
-
-### For Recruiters
 
 ### For Recruiters
 
